@@ -1,0 +1,58 @@
+{
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/Views/ForgotPasswordViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/Views/ResetPasswordViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/BillsAndPayments/Models/BillingModels.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingModels.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingModels.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingModels.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingModels.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingModels.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/BillsAndPayments/ViewModels/BillingViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillingViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/BillsAndPayments/Views/BillsViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillsViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillsViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillsViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillsViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BillsViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Chat/Models/ChatModels.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatModels.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatModels.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatModels.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatModels.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatModels.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Chat/ViewModels/ChatViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Chat/Views/ChatRoomViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatRoomViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatRoomViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatRoomViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatRoomViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ChatRoomViewController.swiftdeps"
+  }
+}

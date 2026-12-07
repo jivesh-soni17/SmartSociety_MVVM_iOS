@@ -1,0 +1,58 @@
+{
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Tracking/Models/TrackingModels.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingModels.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingModels.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingModels.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingModels.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingModels.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Tracking/ViewModels/DeliveryTrackingViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/DeliveryTrackingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/DeliveryTrackingViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/DeliveryTrackingViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/DeliveryTrackingViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/DeliveryTrackingViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Tracking/ViewModels/TrackingViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/TrackingViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Tracking/Views/LiveDeliveryTrackingViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveDeliveryTrackingViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveDeliveryTrackingViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveDeliveryTrackingViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveDeliveryTrackingViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveDeliveryTrackingViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Tracking/Views/LiveTrackingViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveTrackingViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveTrackingViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveTrackingViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveTrackingViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LiveTrackingViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Visitors/Models/VisitorModels.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorModels.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorModels.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorModels.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorModels.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorModels.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Visitors/ViewModels/VisitorViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Visitors/Views/VisitorViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/VisitorViewController.swiftdeps"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/App/AppCoordinator.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppCoordinator.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppCoordinator.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppCoordinator.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppCoordinator.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/App/AppDelegate.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppDelegate.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppDelegate.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/App/SceneDelegate.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/SceneDelegate.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/SceneDelegate.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/CommonUI/Base/BaseViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/CommonUI/Base/BaseViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/BaseViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/CommonUI/Views/OTPInputView.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPInputView.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPInputView.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPInputView.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPInputView.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPInputView.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Core/Biometrics/FaceRecognitionManager.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/FaceRecognitionManager.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/FaceRecognitionManager.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/FaceRecognitionManager.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/FaceRecognitionManager.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/FaceRecognitionManager.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Core/Constants/APIConstants.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/APIConstants.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/APIConstants.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/APIConstants.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/APIConstants.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/APIConstants.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Core/Constants/AppConstants.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppConstants.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppConstants.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppConstants.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppConstants.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/AppConstants.swiftdeps"
+  }
+}

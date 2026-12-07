@@ -1,0 +1,58 @@
+{
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/ViewModels/ForgotPasswordViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ForgotPasswordViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/ViewModels/LoginViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/ViewModels/OTPViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/ViewModels/RegistrationViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/ViewModels/ResetPasswordViewModel.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewModel.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewModel.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewModel.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewModel.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/ResetPasswordViewModel.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/Views/LoginViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/LoginViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/Views/OTPViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/OTPViewController.swiftdeps"
+  },
+  "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/SmartSociety/Features/Auth/Views/RegistrationViewController.swift" : {
+    "const-values" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewController.swiftconstvalues",
+    "dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewController.d",
+    "diagnostics" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewController.dia",
+    "object" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewController.o",
+    "swift-dependencies" : "/Users/sagarmodi/Desktop/SmartSociety_MVVM_iOS/build/SmartSociety.build/Debug-iphonesimulator/SmartSociety.build/Objects-normal/arm64/RegistrationViewController.swiftdeps"
+  }
+}

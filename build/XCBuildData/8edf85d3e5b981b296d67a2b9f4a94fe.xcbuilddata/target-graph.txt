@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'SmartSociety' in project 'SmartSociety' (no dependencies)
